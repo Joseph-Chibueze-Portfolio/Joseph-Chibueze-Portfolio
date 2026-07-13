@@ -2,6 +2,9 @@
 
 I am a Data Analyst specializing in building clean, interactive dashboards and turning messy, raw data into clear, actionable business insights. I am passionate about using data to solve real-world problems and help teams make better decisions.
 
+## My Projects
+- HR Analytics Dashboard: [https://github.com/Joseph-Chibueze-Portfolio/hr-attrition-analytics/commit/733a13ebdcf817a29b89ffb2db7577db61a03f71]
+
 ## 🚀 What I'm Up To
 - 🔭 Currently working on: A comprehensive student performance dataset to uncover trends in academic outcomes.
 - 🌱 Currently learning: Deepening my expertise in SQL, Power BI, and Advanced Excel techniques to further enhance my data modeling capabilities.
@@ -15,7 +18,6 @@ I am a Data Analyst specializing in building clean, interactive dashboards and t
 - Data Analysis: Logical problem solving and trend identification.
 
 ## 📬 How to reach me
-- Professional Portfolio: [https://github.com/Joseph-Chibueze-Portfolio/hr-attrition-analytics/commit/733a13ebdcf817a29b89ffb2db7577db61a03f71]
 - LinkedIn: [https://www.linkedin.com/in/joseph-chibueze-7965a6205]
 - Email: [josephchibuezechinonso@gmail.com]
 
